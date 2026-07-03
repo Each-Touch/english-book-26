@@ -1,0 +1,79 @@
+{
+  "voice": "adult male | teacher clear",
+  "reference": "12-adult-male-teacher-clear.wav",
+  "cfg_value": 1.35,
+  "inference_timesteps": 12,
+  "normalize": false,
+  "pages": [
+    {
+      "page": 0,
+      "visible": "Two Young Trees",
+      "speech": "Two Young Trees"
+    },
+    {
+      "page": 1,
+      "visible": "Two young trees are standing at the top of a hill.",
+      "speech": "Two young trees are standing at the top of a hill."
+    },
+    {
+      "page": 2,
+      "visible": "Their names are Tim and Alan.",
+      "speech": "Their names are Tim and Alan."
+    },
+    {
+      "page": 3,
+      "visible": "One day, it's sunny and warm.",
+      "speech": "One day, it's sunny and warm."
+    },
+    {
+      "page": 4,
+      "visible": "Some birds are singing in the trees.",
+      "speech": "Some birds are singing in the trees."
+    },
+    {
+      "page": 5,
+      "visible": "The wind blows, and the trees start talking.",
+      "speech": "The wind blows, and the trees start talking."
+    },
+    {
+      "page": 6,
+      "visible": "\"What do you want to be when you grow up?\" asks Tim.",
+      "speech": "\"What do you want to be when you grow up?\" asks Tim."
+    },
+    {
+      "page": 7,
+      "visible": "\"I'm not sure. I think I'll choose to be a chair or a desk,\" answers Alan.",
+      "speech": "\"I'm not sure. I think I'll choose to be a chair or a desk,\" answers Alan."
+    },
+    {
+      "page": 8,
+      "visible": "\"Maybe I want to be a toy box. I like children.\"",
+      "speech": "\"Maybe I want to be a toy box. I like children.\""
+    },
+    {
+      "page": 9,
+      "visible": "\"What about you?\" asks Alan.",
+      "speech": "\"What about you?\" asks Alan."
+    },
+    {
+      "page": 10,
+      "visible": "\"Me?\" says Tim.",
+      "speech": "\"Me?\" says Tim."
+    },
+    {
+      "page": 11,
+      "visible": "\"I just want to be a tree.\"",
+      "speech": "\"I just want to be a tree.\""
+    },
+    {
+      "page": 12,
+      "visible": "\"I'll be a home for birds, grow many apples and spread my seeds.\"",
+      "speech": "\"I'll be a home for birds, grow many apples and spread my seeds.\""
+    },
+    {
+      "page": 13,
+      "visible": "\"And when it's sunny and hot, people and animals can stand in my shade.\"",
+      "speech": "\"And when it's sunny and hot, people and animals can stand in my shade.\""
+    }
+  ]
+}
