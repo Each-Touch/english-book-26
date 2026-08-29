@@ -114,13 +114,13 @@
       "translation": "动物"
     },
     "answer": {
-      "phonetic": "/ˈænsər/",
-      "translation": "回答",
-      "cardId": "core-012"
+      "phonetic": "/ˈɑːnsə/",
+      "translation": "回答；答案",
+      "cardId": "core-014"
     },
     "answers": {
-      "phonetic": "/ˈænsərz/",
-      "translation": "答案"
+      "phonetic": "/ˈɑːnsəz/",
+      "translation": "回答"
     },
     "apples": {
       "phonetic": "/ˈæpəlz/",
@@ -143,22 +143,22 @@
       "translation": "是"
     },
     "bird": {
-      "phonetic": "/bɜːrd/",
+      "phonetic": "/bɜːd/",
       "translation": "鸟",
       "cardId": "core-005"
     },
     "birds": {
-      "phonetic": "/bərdz/",
-      "translation": "鸟类"
+      "phonetic": "/bɜːdz/",
+      "translation": "鸟；鸟类"
     },
     "blow": {
-      "phonetic": "/bloʊ/",
-      "translation": "吹",
+      "phonetic": "/bləʊ/",
+      "translation": "吹；刮",
       "cardId": "core-008"
     },
     "blows": {
-      "phonetic": "/bloʊz/",
-      "translation": "打击"
+      "phonetic": "/bləʊz/",
+      "translation": "吹；刮"
     },
     "box": {
       "phonetic": "/bɑks/",
@@ -179,7 +179,7 @@
     "choose": {
       "phonetic": "/tʃuːz/",
       "translation": "选择",
-      "cardId": "core-011"
+      "cardId": "core-012"
     },
     "day": {
       "phonetic": "/deɪ/",
@@ -203,13 +203,13 @@
     },
     "hill": {
       "phonetic": "/hɪl/",
-      "translation": "小山",
+      "translation": "小山；山丘",
       "cardId": "core-003"
     },
     "home": {
-      "phonetic": "/hoʊm/",
-      "translation": "家",
-      "cardId": "core-014"
+      "phonetic": "/həʊm/",
+      "translation": "家；在家",
+      "cardId": "core-018"
     },
     "hot": {
       "phonetic": "/hɑt/",
@@ -236,8 +236,9 @@
       "translation": "它的；它是"
     },
     "just": {
-      "phonetic": "/ʤɪst/",
-      "translation": "只是"
+      "phonetic": "/dʒʌst/",
+      "translation": "仅仅；刚刚；公正的",
+      "cardId": "core-017"
     },
     "like": {
       "phonetic": "/laɪk/",
@@ -249,7 +250,8 @@
     },
     "maybe": {
       "phonetic": "/ˈmeɪbi/",
-      "translation": "或许"
+      "translation": "也许；可能",
+      "cardId": "core-015"
     },
     "me": {
       "phonetic": "/mi/",
@@ -276,8 +278,9 @@
       "translation": "一"
     },
     "or": {
-      "phonetic": "/ɔːr/",
-      "translation": "或者"
+      "phonetic": "/ɔː/",
+      "translation": "或者；还是",
+      "cardId": "core-013"
     },
     "people": {
       "phonetic": "/ˈpipəl/",
@@ -290,15 +293,15 @@
     "seed": {
       "phonetic": "/siːd/",
       "translation": "种子",
-      "cardId": "core-016"
+      "cardId": "core-020"
     },
     "seeds": {
-      "phonetic": "/sidz/",
+      "phonetic": "/siːdz/",
       "translation": "种子"
     },
     "shade": {
       "phonetic": "/ʃeɪd/",
-      "translation": "阴影"
+      "translation": "树荫；阴凉处"
     },
     "sing": {
       "phonetic": "/sɪŋ/",
@@ -315,17 +318,17 @@
     },
     "spread": {
       "phonetic": "/spred/",
-      "translation": "传播",
-      "cardId": "core-015"
+      "translation": "展开；传播；撒",
+      "cardId": "core-019"
     },
     "stand": {
       "phonetic": "/stænd/",
-      "translation": "站立",
+      "translation": "站立；位于",
       "cardId": "core-001"
     },
     "standing": {
       "phonetic": "/ˈstændɪŋ/",
-      "translation": "常设"
+      "translation": "站立着"
     },
     "start": {
       "phonetic": "/stɑrt/",
@@ -336,18 +339,18 @@
       "translation": "阳光明媚"
     },
     "sure": {
-      "phonetic": "/ʃʊr/",
-      "translation": "确信的",
+      "phonetic": "/ʃʊə/",
+      "translation": "确信的；当然",
       "cardId": "core-010"
     },
     "talk": {
       "phonetic": "/tɔːk/",
-      "translation": "谈话",
+      "translation": "交谈；谈话",
       "cardId": "core-009"
     },
     "talking": {
-      "phonetic": "/ˈtɔkɪŋ/",
-      "translation": "说"
+      "phonetic": "/ˈtɔːkɪŋ/",
+      "translation": "交谈；说话"
     },
     "the": {
       "phonetic": "/ðə/",
@@ -359,7 +362,8 @@
     },
     "think": {
       "phonetic": "/θɪŋk/",
-      "translation": "思考"
+      "translation": "想；思考；认为",
+      "cardId": "core-011"
     },
     "tim": {
       "phonetic": "/tɪm/",
@@ -370,14 +374,14 @@
       "translation": "到；向"
     },
     "top": {
-      "phonetic": "/tɑːp/",
-      "translation": "顶端",
+      "phonetic": "/tɒp/",
+      "translation": "顶部；顶端",
       "cardId": "core-002"
     },
     "toy": {
       "phonetic": "/tɔɪ/",
       "translation": "玩具",
-      "cardId": "core-013"
+      "cardId": "core-016"
     },
     "tree": {
       "phonetic": "/tri/",
@@ -400,8 +404,8 @@
       "translation": "想"
     },
     "warm": {
-      "phonetic": "/wɔːrm/",
-      "translation": "温暖的",
+      "phonetic": "/wɔːm/",
+      "translation": "温暖的；热情的",
       "cardId": "core-004"
     },
     "what": {
@@ -432,55 +436,55 @@
       "word": "stand",
       "speak": "stand",
       "phonetic": "/stænd/",
-      "meaning": "站立",
+      "meaning": "站立；位于",
       "memory": "stand → 站立",
       "match": "stand",
       "example": "\"And when it's sunny and hot, people and animals can stand in my shade.\" “当天气晴朗炎热时，人们和动物可以站在我的树荫下。”",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-002",
       "word": "top",
       "speak": "top",
-      "phonetic": "/tɑːp/",
-      "meaning": "顶端",
-      "memory": "top → 顶端",
+      "phonetic": "/tɒp/",
+      "meaning": "顶部；顶端",
+      "memory": "top → 顶部",
       "match": "top",
       "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-003",
       "word": "hill",
       "speak": "hill",
       "phonetic": "/hɪl/",
-      "meaning": "小山",
+      "meaning": "小山；山丘",
       "memory": "hill → 小山",
       "match": "hill",
       "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-004",
       "word": "warm",
       "speak": "warm",
-      "phonetic": "/wɔːrm/",
-      "meaning": "温暖的",
+      "phonetic": "/wɔːm/",
+      "meaning": "温暖的；热情的",
       "memory": "warm → 温暖的",
       "match": "warm",
       "example": "One day, it's sunny and warm. 一天，天气晴朗又温暖。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-005",
       "word": "bird",
       "speak": "bird",
-      "phonetic": "/bɜːrd/",
+      "phonetic": "/bɜːd/",
       "meaning": "鸟",
       "memory": "bird → 鸟",
       "match": "bird",
-      "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "example": "Some birds are singing in the trees. 一些鸟儿在树上唱歌。",
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-006",
@@ -490,8 +494,8 @@
       "meaning": "唱歌",
       "memory": "sing → 唱歌",
       "match": "sing",
-      "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "example": "Some birds are singing in the trees. 一些鸟儿在树上唱歌。",
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-007",
@@ -502,43 +506,54 @@
       "memory": "wind → 风",
       "match": "wind",
       "example": "The wind blows, and the trees start talking. 风吹起来，树开始交谈。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-008",
       "word": "blow",
       "speak": "blow",
-      "phonetic": "/bloʊ/",
-      "meaning": "吹",
+      "phonetic": "/bləʊ/",
+      "meaning": "吹；刮",
       "memory": "blow → 吹",
       "match": "blow",
-      "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "example": "The wind blows, and the trees start talking. 风吹起来，树开始交谈。",
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-009",
       "word": "talk",
       "speak": "talk",
       "phonetic": "/tɔːk/",
-      "meaning": "谈话",
-      "memory": "talk → 谈话",
+      "meaning": "交谈；谈话",
+      "memory": "talk → 交谈",
       "match": "talk",
-      "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "example": "The wind blows, and the trees start talking. 风吹起来，树开始交谈。",
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-010",
       "word": "sure",
       "speak": "sure",
-      "phonetic": "/ʃʊr/",
-      "meaning": "确信的",
+      "phonetic": "/ʃʊə/",
+      "meaning": "确信的；当然",
       "memory": "sure → 确信的",
       "match": "sure",
       "example": "\"I'm not sure. I think I'll choose to be a chair or a desk,\" answers Alan. Alan 回答：“我不确定。我想我会选择变成一把椅子或一张桌子。”",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-011",
+      "word": "think",
+      "speak": "think",
+      "phonetic": "/θɪŋk/",
+      "meaning": "想；思考；认为",
+      "memory": "think → 想",
+      "match": "think",
+      "example": "\"I'm not sure. I think I'll choose to be a chair or a desk,\" answers Alan. Alan 回答：“我不确定。我想我会选择变成一把椅子或一张桌子。”",
+      "note": "先听发音，再放回原句跟读一遍。"
+    },
+    {
+      "id": "core-012",
       "word": "choose",
       "speak": "choose",
       "phonetic": "/tʃuːz/",
@@ -546,21 +561,43 @@
       "memory": "choose → 选择",
       "match": "choose",
       "example": "\"I'm not sure. I think I'll choose to be a chair or a desk,\" answers Alan. Alan 回答：“我不确定。我想我会选择变成一把椅子或一张桌子。”",
-      "note": "先听发音，再跟着句子读一遍。"
-    },
-    {
-      "id": "core-012",
-      "word": "answer",
-      "speak": "answer",
-      "phonetic": "/ˈænsər/",
-      "meaning": "回答",
-      "memory": "answer → 回答",
-      "match": "answer",
-      "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
       "id": "core-013",
+      "word": "or",
+      "speak": "or",
+      "phonetic": "/ɔː/",
+      "meaning": "或者；还是",
+      "memory": "or → 或者",
+      "match": "or",
+      "example": "\"I'm not sure. I think I'll choose to be a chair or a desk,\" answers Alan. Alan 回答：“我不确定。我想我会选择变成一把椅子或一张桌子。”",
+      "note": "先听发音，再放回原句跟读一遍。"
+    },
+    {
+      "id": "core-014",
+      "word": "answer",
+      "speak": "answer",
+      "phonetic": "/ˈɑːnsə/",
+      "meaning": "回答；答案",
+      "memory": "answer → 回答",
+      "match": "answer",
+      "example": "\"I'm not sure. I think I'll choose to be a chair or a desk,\" answers Alan. Alan 回答：“我不确定。我想我会选择变成一把椅子或一张桌子。”",
+      "note": "先听发音，再放回原句跟读一遍。"
+    },
+    {
+      "id": "core-015",
+      "word": "maybe",
+      "speak": "maybe",
+      "phonetic": "/ˈmeɪbi/",
+      "meaning": "也许；可能",
+      "memory": "maybe → 也许",
+      "match": "maybe",
+      "example": "\"Maybe I want to be a toy box. I like children.\" “也许我想成为一个玩具箱。我喜欢孩子们。”",
+      "note": "先听发音，再放回原句跟读一遍。"
+    },
+    {
+      "id": "core-016",
       "word": "toy",
       "speak": "toy",
       "phonetic": "/tɔɪ/",
@@ -568,66 +605,77 @@
       "memory": "toy → 玩具",
       "match": "toy",
       "example": "\"Maybe I want to be a toy box. I like children.\" “也许我想成为一个玩具箱。我喜欢孩子们。”",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
-      "id": "core-014",
+      "id": "core-017",
+      "word": "just",
+      "speak": "just",
+      "phonetic": "/dʒʌst/",
+      "meaning": "仅仅；刚刚；公正的",
+      "memory": "just → 仅仅",
+      "match": "just",
+      "example": "\"I just want to be a tree.\" “我只想成为一棵树。”",
+      "note": "先听发音，再放回原句跟读一遍。"
+    },
+    {
+      "id": "core-018",
       "word": "home",
       "speak": "home",
-      "phonetic": "/hoʊm/",
-      "meaning": "家",
+      "phonetic": "/həʊm/",
+      "meaning": "家；在家",
       "memory": "home → 家",
       "match": "home",
       "example": "\"I'll be a home for birds, grow many apples and spread my seeds.\" “我要成为鸟儿的家，结出许多苹果，并传播我的种子。”",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
-      "id": "core-015",
+      "id": "core-019",
       "word": "spread",
       "speak": "spread",
       "phonetic": "/spred/",
-      "meaning": "传播",
-      "memory": "spread → 传播",
+      "meaning": "展开；传播；撒",
+      "memory": "spread → 展开",
       "match": "spread",
       "example": "\"I'll be a home for birds, grow many apples and spread my seeds.\" “我要成为鸟儿的家，结出许多苹果，并传播我的种子。”",
-      "note": "先听发音，再跟着句子读一遍。"
+      "note": "先听发音，再放回原句跟读一遍。"
     },
     {
-      "id": "core-016",
+      "id": "core-020",
       "word": "seed",
       "speak": "seed",
       "phonetic": "/siːd/",
       "meaning": "种子",
       "memory": "seed → 种子",
       "match": "seed",
-      "example": "Two young trees are standing at the top of a hill. 两棵小树站在山顶上。",
-      "note": "先听发音，再跟着句子读一遍。"
+      "example": "\"I'll be a home for birds, grow many apples and spread my seeds.\" “我要成为鸟儿的家，结出许多苹果，并传播我的种子。”",
+      "note": "先听发音，再放回原句跟读一遍。"
     }
   ],
   "coreWords": [
     {
       "word": "stand",
       "ipa": "/stænd/",
-      "meaning": "站立"
+      "meaning": "站立；位于"
     },
     {
       "word": "top",
-      "ipa": "/tɑːp/",
-      "meaning": "顶端"
+      "ipa": "/tɒp/",
+      "meaning": "顶部；顶端"
     },
     {
       "word": "hill",
       "ipa": "/hɪl/",
-      "meaning": "小山"
+      "meaning": "小山；山丘"
     },
     {
       "word": "warm",
-      "ipa": "/wɔːrm/",
-      "meaning": "温暖的"
+      "ipa": "/wɔːm/",
+      "meaning": "温暖的；热情的"
     },
     {
       "word": "bird",
-      "ipa": "/bɜːrd/",
+      "ipa": "/bɜːd/",
       "meaning": "鸟"
     },
     {
@@ -642,18 +690,23 @@
     },
     {
       "word": "blow",
-      "ipa": "/bloʊ/",
-      "meaning": "吹"
+      "ipa": "/bləʊ/",
+      "meaning": "吹；刮"
     },
     {
       "word": "talk",
       "ipa": "/tɔːk/",
-      "meaning": "谈话"
+      "meaning": "交谈；谈话"
     },
     {
       "word": "sure",
-      "ipa": "/ʃʊr/",
-      "meaning": "确信的"
+      "ipa": "/ʃʊə/",
+      "meaning": "确信的；当然"
+    },
+    {
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "meaning": "想；思考；认为"
     },
     {
       "word": "choose",
@@ -661,9 +714,19 @@
       "meaning": "选择"
     },
     {
+      "word": "or",
+      "ipa": "/ɔː/",
+      "meaning": "或者；还是"
+    },
+    {
       "word": "answer",
-      "ipa": "/ˈænsər/",
-      "meaning": "回答"
+      "ipa": "/ˈɑːnsə/",
+      "meaning": "回答；答案"
+    },
+    {
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "meaning": "也许；可能"
     },
     {
       "word": "toy",
@@ -671,14 +734,19 @@
       "meaning": "玩具"
     },
     {
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "meaning": "仅仅；刚刚；公正的"
+    },
+    {
       "word": "home",
-      "ipa": "/hoʊm/",
-      "meaning": "家"
+      "ipa": "/həʊm/",
+      "meaning": "家；在家"
     },
     {
       "word": "spread",
       "ipa": "/spred/",
-      "meaning": "传播"
+      "meaning": "展开；传播；撒"
     },
     {
       "word": "seed",
